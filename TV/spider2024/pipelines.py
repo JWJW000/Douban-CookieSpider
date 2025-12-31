@@ -13,7 +13,7 @@ class ExcelPipeline:
         spider.logger.info("Excel 文件已创建")
 
     def close_spider(self, spider):
-        self.wb.save(r"D:\AAAPycharmProjects\douban_reviews.xlsx")  # 保存为一个文件
+        self.wb.save(r"D:\github\Douban-CookieSpider\TV\douban_reviews.xlsx")  # 保存为一个文件
         spider.logger.info("Excel 文件已保存")
 
     def process_item(self, item, spider):

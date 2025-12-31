@@ -67,5 +67,5 @@ class ActorDetailSpider(scrapy.Spider):
 
     def closed(self, reason):
         # 在爬虫结束时将结果保存到 JSON 文件中
-        with open('D:\\AAAPycharmProjects\\TV\\actors_info.json', 'w', encoding='utf-8') as f:
+        with open('D:\\github\\Douban-CookieSpider\\TV\\actors_info.json', 'w', encoding='utf-8') as f:
             json.dump(self.actor_infos, f, ensure_ascii=False, indent=4)

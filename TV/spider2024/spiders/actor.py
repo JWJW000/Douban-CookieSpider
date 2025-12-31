@@ -43,6 +43,6 @@ class ActorSpider(scrapy.Spider):
                 items.append(dict(actor_item))
 
         # 将数据写入 JSON 文件，确保以 UTF-8 编码保存
-        with open('D:\\AAAPycharmProjects\\TV\\actors_link.json', 'w', encoding='utf-8') as f:
+        with open('D:\\github\\Douban-CookieSpider\\TV\\actors_link.json', 'w', encoding='utf-8') as f:
             json.dump(items, f, ensure_ascii=False, indent=4)  # 使用 ensure_ascii=False
-        self.log("数据已写入到 D:\\AAAPycharmProjects\\TV\\Actor_link.json 文件")
+        self.log("数据已写入到 D:\\github\\Douban-CookieSpider\\TV\\Actor_link.json 文件")
